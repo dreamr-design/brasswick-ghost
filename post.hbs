@@ -1,0 +1,25 @@
+{{!< default}}
+{{#post}}
+<main id="main">
+  <article class="post">
+    <header class="page-hero post-hero">
+      <div class="wrap post-wrap">
+        <p class="kicker">The journal</p>
+        <h1>{{title}}</h1>
+        <p class="lead">{{excerpt}}</p>
+        <p class="post-meta"><span>Brasswick Roasting Co.</span><span>{{date format="MMMM D, YYYY"}}</span></p>
+      </div>
+    </header>
+
+    <div class="wrap post-wrap">
+      <img class="post-lead" src="{{img_url feature_image}}" alt="{{feature_image_alt}}" width="1200" height="720">
+
+      <div class="post-body">
+        {{content~}}
+      </div>
+
+      <p class="post-back"><a href="{{@site.url}}/blog/"><span aria-hidden="true">&larr;</span> Back to the journal</a></p>
+    </div>
+  </article>
+</main>
+{{/post}}
