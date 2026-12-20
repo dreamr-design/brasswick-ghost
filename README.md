@@ -6,9 +6,9 @@
 
 <!-- theme:badges -->
 <p align="center">
-  <a href="https://dreamr-design.github.io/dreamr-web/themes/coffee-roaster/preview"><img src="https://img.shields.io/badge/demo-live-b0233f" alt="demo: live"></a>
-  <a href="https://github.com/dreamr-design/coffee-roaster-ghost"><img src="https://img.shields.io/badge/format-Ghost-b0233f" alt="format: Ghost"></a>
-  <img src="https://img.shields.io/badge/version-1.0.0-b0233f" alt="version: 1.0.0">
+  <a href="https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview"><img src="https://img.shields.io/badge/demo-live-b0233f" alt="demo: live"></a>
+  <a href="https://github.com/dreamr-design/brasswick-ghost"><img src="https://img.shields.io/badge/format-Ghost-b0233f" alt="format: Ghost"></a>
+  <img src="https://img.shields.io/badge/version-0.1.0-b0233f" alt="version: 0.1.0">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-free-b0233f" alt="license: free"></a>
   <a href="https://dreamr-design.github.io/dreamr-web"><img src="https://img.shields.io/badge/more%20themes-Dreamr-b0233f" alt="more themes: Dreamr"></a>
 </p>
@@ -16,9 +16,9 @@
 
 Brasswick Roasting Co., a fictional eleven-person specialty coffee roaster in an old brass foundry on the Tacoma tideflats. Its shop sells four coffees by the bag (Kiambu AA, Hambela Wamena, Finca La Loma and the Foundry Blend) and two subscription boxes (the Pair and the Bench), every one roasted on Monday on a 1962 drum named Mabel and shipped on Tuesday, whole bean or ground to order. Every bag is drawn by hand with its own label.
 
-Live demo: https://dreamr-design.github.io/dreamr-web/themes/coffee-roaster/preview
+Live demo: https://dreamr-design.github.io/dreamr-web/websites/brasswick/preview
 
-Source repo: https://github.com/dreamr-design/coffee-roaster-ghost
+Source repo: https://github.com/dreamr-design/brasswick-ghost
 
 <!-- theme:callout -->
 
@@ -32,10 +32,10 @@ Source repo: https://github.com/dreamr-design/coffee-roaster-ghost
 Zip the theme folder from inside it:
 
 ```
-zip -r ../coffee-roaster.zip . -x '.git/*'
+zip -r ../brasswick.zip . -x '.git/*'
 ```
 
-In Ghost Admin, open Settings, Design, Change theme, upload `coffee-roaster.zip` and activate it. Then upload `routes.yaml` in Settings, Labs, Routes, so the blog lists at `/blog/` and the home page stays the theme's.
+In Ghost Admin, open Settings, Design, Change theme, upload `brasswick.zip` and activate it. Then upload `routes.yaml` in Settings, Labs, Routes, so the blog lists at `/blog/` and the home page stays the theme's.
 
 Create one page per slug in Pages: `shop`, `product`, `cart`, `about`, `contact`. Each page wears its `page-<slug>.hbs` template; its title and meta description fill the page's own. Every service setting sits in Settings, Design, Theme settings. Write posts as usual: `index.hbs` lists them 6 a page and `post.hbs` shows one, each with the feature image and the alt text you give it.
 
